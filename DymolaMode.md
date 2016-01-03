@@ -19,10 +19,7 @@ A subpackage of the library. `checkModel()` is applied to this package (and all 
 Note, that if your chosen Top-Level package is e.g. a third-level package, `modelica_lib_firstlevel` must include the complete path in the library.  
 Example:  
 Given structure: lib > A > B. Then:  
-```
-modelica_lib_path = '...\lib'  
-modelica_lib_firstlevel = 'A\B'
-```
+`modelica_lib_path = '...\lib'` and `modelica_lib_firstlevel = 'A\B'`
 
 * `modelica_lib_depth` (*int*, default=`1`):  
 How many levels should be listet in the report, e.g. level 1 will list all top-level packages/models, level 2 additionally all second-level packages/models and so on.  
@@ -41,16 +38,16 @@ name attribute of a `Report` instance
 mode attribute of a `Report` instance
 
 * `report_disp` (*list of dictionaries*, default=
+      ``` 
       [{'Key':'Checked Library', 'Val':[chosen first level in Modelica syntax]},
        {'Key':'Pedantic Mode', 'Val': self.dymola_pedantic},
        {'Key':'Level of Detail', 'Val': self.modelica_lib_depth}])):
        {'Key':Branch', 'Val': [Either name of branch or 'no git']}
-disp attribute of a `Report` instance
+      ```  
+      disp attribute of a `Report` instance
 
-* `report_colors` (*dictionary*, default=
-        {'cTrue':'white','cFalse':'red','cNF':'yellow','cErr':'red',
-        'cWrn':'yellow'})
-    colors attribute of a `Report` instance
+* `report_colors` (*dictionary*, default= `{'cTrue':'white','cFalse':'red','cNF':'yellow','cErr':'red', 'cWrn':'yellow'}`):  
+colors attribute of a `Report` instance
 
 For more detailled informations regardings the `Report` attributes, take a look a the documentation of the `Report` class.
 
