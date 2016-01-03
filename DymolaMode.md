@@ -1,6 +1,6 @@
 This instance provides the possibility to apply automatically Dymolas `checkModel()` to a Modelica library (some of its subpackages) and break down the results up to chosen level.
 
-### Note
+### NOTE
 This will only work with Dymola 2016 and newer as the Dymola fuction
 `getLastError` does not provide necesary information in older versions.
 
