@@ -13,5 +13,5 @@ dm = moliana.DymolaMode(pLib, pDym, report_name ='example1', report_path = 'repo
 dm.execute_check('html')
 ```
 
-The corresponding report looks like this:
-[report_example1](https://github.com/jmoeckel/moliana/wiki/img/report_example1.jpg)
+The corresponding report looks like this:  
+![report_example1](https://github.com/jmoeckel/moliana/wiki/img/report_example1.jpg)
