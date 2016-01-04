@@ -7,3 +7,5 @@ This section contains small examples, which should give a first but sufficient i
 * [Example5](https://github.com/jmoeckel/moliana/wiki/Example5) - Adding some displayed information to an already existing report
 * [Example6](https://github.com/jmoeckel/moliana/wiki/Example6) - Comparing two reports to each other
 * [Example7](https://github.com/jmoeckel/moliana/wiki/Example7) - Using Converter to convert an Html report into a `Report` instance and back to an Html file
+
+All examples can be found as runnable Python modules in [examples/examples.py](https://github.com/jmoeckel/moliana/examples/examples.py)
