@@ -16,5 +16,5 @@ rep.disp.append({'Key':'This line', 'Val':'is new'})
 rep.generate_html()
 ```
 
-The corresponding report looks like this:
-[report_example5](https://github.com/jmoeckel/moliana/wiki/img/report_example5.jpg)
+The corresponding report looks like this:  
+![report_example5](https://github.com/jmoeckel/moliana/wiki/img/report_example5.jpg)

@@ -23,7 +23,7 @@ rep2.read_html()
 rep1.compare_to(rep2)
 ```
 
-The corresponding reports looks like this, where in the third report (the one which is the result of the comparison) only the differences between the first two reports are highlighted:
-[report_example2](https://github.com/jmoeckel/moliana/wiki/img/report_example2.jpg)
-[report_example6](https://github.com/jmoeckel/moliana/wiki/img/report_example6.jpg)
-[report_example6_compare](https://github.com/jmoeckel/moliana/wiki/img/report_example6_compare.jpg)
+The corresponding reports looks like this, where in the third report (the one which is the result of the comparison) only the differences between the first two reports are highlighted:  
+![report_example2](https://github.com/jmoeckel/moliana/wiki/img/report_example2.jpg)  
+![report_example6](https://github.com/jmoeckel/moliana/wiki/img/report_example6.jpg)  
+![report_example6_compare](https://github.com/jmoeckel/moliana/wiki/img/report_example6_compare.jpg)

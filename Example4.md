@@ -24,6 +24,6 @@ dm.report_colors = {'cFalse': 'blue'}
 dm.execute_check('html')
 ```   
 
-The corresponding reports look like this:
-[report_example41](https://github.com/jmoeckel/moliana/wiki/img/report_example41.jpg)
-[report_example42](https://github.com/jmoeckel/moliana/wiki/img/report_example42.jpg)
+The corresponding reports look like this:  
+![report_example41](https://github.com/jmoeckel/moliana/wiki/img/report_example41.jpg)  
+![report_example42](https://github.com/jmoeckel/moliana/wiki/img/report_example42.jpg)

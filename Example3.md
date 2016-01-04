@@ -25,5 +25,5 @@ dm = moliana.DymolaMode(pLib, pDym, **options)
 dm.execute_check('html')
 ```
 
-The corresponding report looks like this:
-[report_example3](https://github.com/jmoeckel/moliana/wiki/img/report_example3.jpg)
+The corresponding report looks like this:  
+![report_example3](https://github.com/jmoeckel/moliana/wiki/img/report_example3.jpg)
