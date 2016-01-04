@@ -8,4 +8,4 @@ This section contains small examples, which should give a first but sufficient i
 * [Example6](https://github.com/jmoeckel/moliana/wiki/Example6) - Comparing two reports to each other
 * [Example7](https://github.com/jmoeckel/moliana/wiki/Example7) - Using Converter to convert an Html report into a `Report` instance
 
-All examples can be found as runnable Python modules in [examples/examples.py](https://github.com/jmoeckel/moliana/examples/examples.py)
+All examples can be found as runnable Python modules in [examples/examples.py](https://github.com/jmoeckel/moliana/blob/master/examples/examples.py)
