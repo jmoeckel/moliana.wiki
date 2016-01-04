@@ -1,5 +1,3 @@
-# Usage of `Converter`
-
 A `Converter` instance is used to convert the Html report file `example6` into a `Report` instance.
 
 The name of the `Report` instance is changed to `example7` and an Html report file is generated.
