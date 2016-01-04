@@ -1,5 +1,3 @@
-# Usage of `modelica_lib_firstlevel`
-
 Moliana.DymolaMode is applied to the Modelica library `test_library`.
 
 `modelica_lib_firstlevel` is set to `L1Pck1`, i.e. the top level in the library, which is considered by Dymolas `checkModel()` is `L1Pck1` and no longer the library itself.  

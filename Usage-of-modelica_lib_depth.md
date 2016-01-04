@@ -1,5 +1,3 @@
-# Usage of `modelica_lib_depth`
-
 Moliana.DymolaMode is applied to the Modelica library `test_library`. `modelica_lib_depth` is set to `3`, i.e. Dymolas `checkModel()` is applied to each package/model in `test_library` up to the third level, where the library itself would be level `0`.  
 An Html report is generated with the name `example2` in folder `reports`.
 

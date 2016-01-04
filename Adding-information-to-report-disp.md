@@ -1,5 +1,4 @@
-# Adding disp information to a report
-A report instance is initialized and filled with data of an already existing report (in this case `example1.html` of [Example1](https://github.com/jmoeckel/moliana/wiki/Example1)). The `disp` dictionary is extended by a new information.
+A report instance is initialized and filled with data of an already existing report (in this case `example1.html` of [Example1](https://github.com/jmoeckel/moliana/wiki/General-Usage-of-Moliana)). The `disp` dictionary is extended by a new information.
 
 The changed report is converted to an Html file with the name `example5` in folder `reports`.
 

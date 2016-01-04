@@ -1,4 +1,3 @@
-# General Usage of Moliana
 Moliana.DymolaMode is applied to the Modelica library `test_library`. An Html report is generated with the name `example1` in folder `reports`.
 
 ``` Python

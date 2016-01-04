@@ -28,12 +28,12 @@ Mandatory keys:
   * `'Wrn'` (contains number of warnings)   
 
   Example:  
-  ```
-  cont = [{'Pck':Lib,
+```
+cont = [{'Pck':Lib,
             'Res':'True',
             'Err':'9',
             'Wrn':'2'}]
-  ```
+```
 
 * `mode` (*string*, default=`None`):  
     Either an HTML report only contains the name of the package/model and
@@ -66,11 +66,13 @@ Mandatory keys:
 An HTML file is generated, which contains two tables. First table gives an overview over chosen options, second table displays row-wise results of checkModel() applied on some packages/models.
 
 * `read_html(filepath=None)`:  
-A HTML file, which must correspond to the structure given by `generate_html()`, is parsed and its content set as values of the report instance.  
+A HTML file, which must correspond to the structure given by `generate_html()`, is parsed and its content set as values of the report
+instance.      
+    * Optional Argument  
+      * `filepath` (*string*):  
+        path to a report-html file. If not given, reports name and path
+        attribute are used.
 
-  **Optional Argument:**
-    * `filepath` (*string*):  
-       path to a report-html file. If not given, reports name and path attribute are used.
 
 * `compare_to(rep2)`:  
 Compares this Report instance to the the instance rep2. An HTML is generated, which have the same layout as the usual HTML report, but uses different colors:   
@@ -78,11 +80,12 @@ Compares this Report instance to the the instance rep2. An HTML is generated, wh
   * If the result is worse, the cell's background color is set to red.   
   * If there is no change, cell's background color remains white.  
 
-  The new report has an additional information, to which instance it has been compared.  
+  The new report has an additional information, to which instance it has been compared.
 
-  **Argument:**  
+  * Argument:
     * `rep2` (*Report*):  
-    A Report instance, which is compare to the self instance  
+    A Report instance, which is compare to the self instance
 
- **Returns:**   
- A HTML file is generated which displays the results of the comparison. The filename is `'[self.name]_compare.html'`.
+ * Returns:  
+A HTML file is generated which displays the results of the comparison.
+The filename is `'[self.name]_compare.html'`.

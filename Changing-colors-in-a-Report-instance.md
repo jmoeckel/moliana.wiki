@@ -1,5 +1,3 @@
-# Changing Color-Setting in one `Report` instance
-
 Moliana.DymolaMode is applied to the Modelica library `test_library`. An Html report is generated with the name `example41` in folder `reports`.   
 After that, the color regarding the keyword `False` is changed. Based on this changed instance, a second Html report is generated with the name `example42` in folder `reports`.
 

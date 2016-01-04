@@ -1,16 +1,15 @@
 This instance provides the possibility to apply automatically Dymolas `checkModel()` to a Modelica library (some of its subpackages) and break down the results up to chosen level.
 
-### NOTE
-This will only work with Dymola 2016 and newer as the Dymola fuction
-`getLastError` does not provide necesary information in older versions.
+### Note
+This will only work with Dymola 2016 and newer as the Dymola fuction `getLastError` does not provide necesary information in older versions.
 
-### ATTRIBUTES
+### Attributes
 * `modelica_lib_path` (*string*):   
 Path to a Modelica library
 * `dymola_path` (*string*):  
 Path to the Dymola installation, e.g. dymola.exe
 
-### OPTIONAL ATTRIBUTES
+### Optional Attributes
 * `dymola_pedantic` (*bool*, default=`False`):  
 If true, `checkModel()` is executed in pedantic mode
 
@@ -38,7 +37,7 @@ name attribute of a `Report` instance
 mode attribute of a `Report` instance
 
 * `report_disp` (*list of dictionaries*, default=
-      ``` 
+      ```
       [{'Key':'Checked Library', 'Val':[chosen first level in Modelica syntax]},
        {'Key':'Pedantic Mode', 'Val': self.dymola_pedantic},
        {'Key':'Level of Detail', 'Val': self.modelica_lib_depth}])):
