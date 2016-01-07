@@ -2,7 +2,7 @@ Moliana.DymolaMode is applied to the Modelica library `test_library`.
 
 `modelica_lib_firstlevel` is set to `L1Pck1`, i.e. the top level in the library, which is considered by Dymolas `checkModel()` is `L1Pck1` and no longer the library itself.  
 
-`modelica_lib_depth` is set to `3`. Because of the usage of `modelica_lib_firstlevel` (and in contrast to [this](https://github.com/jmoeckel/moliana/wiki/Usage-of-modelica_lib_depth) example) Dymolas `checkModel()` is now applied to each package/model in `test_library.L1Pck1` up to the third level, where the package `L1Pck1` itself would be level `0`.  
+`modelica_lib_depth` is set to `3`. Because of the usage of `modelica_lib_firstlevel` (and in contrast to [this](Usage-of-modelica_lib_depth) example) Dymolas `checkModel()` is now applied to each package/model in `test_library.L1Pck1` up to the third level, where the package `L1Pck1` itself would be level `0`.  
 
 An Html report is generated with the name `example3` in folder `reports`.
 

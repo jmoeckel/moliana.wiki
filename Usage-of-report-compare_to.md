@@ -1,5 +1,5 @@
 Two Report instances are initialized and filled with data from already existing Html files:
-One is the Html file, which is the output of [Example2](https://github.com/jmoeckel/moliana/wiki/Usage-of-modelica_lib_depth), the second is a manually altered and compact version of this file, which has the name `example6` ('compact' means, that only the overall check result is displayed. See `Report.mode` for more information).
+One is the Html file, which is the output of [Example2](Usage-of-modelica_lib_depth), the second is a manually altered and compact version of this file, which has the name `example6` ('compact' means, that only the overall check result is displayed. See `Report.mode` for more information).
 
 The report based on `example6` is compared to the other one using the `compare_to` function. An Html report is generated with the name `example6_compare` in folder `reports`.
 
