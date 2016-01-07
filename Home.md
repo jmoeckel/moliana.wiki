@@ -12,5 +12,5 @@ Of course this could be used for different usecases, but its main purpose is the
 
 Besides this short description regarding the purpose of Moliana, this wiki concentrates on two main parts:
 
-* [UserInterface](../UserInterface) - classes of Moliana and their attributes
-* [Examples](../Examples) - the usage of Moliana
+* [UserInterface](UserInterface) - classes of Moliana and their attributes
+* [Examples](Examples) - the usage of Moliana
