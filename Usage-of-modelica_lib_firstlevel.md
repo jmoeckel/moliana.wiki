@@ -24,4 +24,4 @@ dm.execute_check('html')
 ```
 
 The corresponding report looks like this:  
-![report_example3](https://github.com/jmoeckel/moliana/wiki/img/report_example3.jpg)
+![report_example3](./img/report_example3.jpg)
